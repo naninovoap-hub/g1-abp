@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enviar Dinero</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+    <!--CSS INTERNO-->
+    <link rel="stylesheet" href="assets/css/estilos.css">
+
+
+</head>
+
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-primary-subtle">
+        <div class="container">
+            <a class="navbar-brand" href="#">Alky-Wallet</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="./index.html">Inicio</a>
+                    <a class="nav-link" href="./menu.html">Menu Principal</a>
+                    <a class="nav-link" href="./deposito.html">Deposito</a>
+                    <a class="nav-link active" aria-current="page" href="./enviar.html">Enviar Dinero</a>
+                    <a class="nav-link" href="./transacciones.html">Transacciones</a>
+                    <a class="nav-link" href="./login.html">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="py-3">
+        <h1 class="text-center text-enfasis-primary">Enviar Dinero</h1>
+
+    </header>
+    <main class="container">
+        <section class="row">
+            <div class="col-12 col-md-8 col-lg-6 mx-auto">
+                <form>
+                    <div class="mb-3">
+                        <label for="searchContact">Buscar en la agenda de transferencias:</label>
+                        <input type="text" class="form-control" id="searchContact" placeholder="Search contact">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Agregar nuevo contacto</button>
+                    <div>
+                    <h2>Contactos</h2>
+                </div>
+                    <ul id="contactList" class="list-group">
+                        <li class="list-group-item">
+                            <div class="contact-info">
+                                <span class="contact-name">John Doe</span>
+                                <span class="contact-details">CBU: 123456789, Alias: john.doe, Banco: ABC Bank</span>
+                            </div>
+                        </li>
+                        <li class="list-group-item">
+                            <div class="contact-info">
+                                <span class="contact-name">Jane Smith</span>
+                                <span class="contact-details">CBU: 987654321, Alias: jane.smith, Banco: XYZ Bank</span>
+                            </div>
+                        </li>
+                        <button type="submit" class="btn btn-primary">Enviar dinero</button>
+                </form>
+                <br>
+                <a href="menu.html" class="btn btn-secondary">Volver al Menú Principal</a>
+            </div>
+</body>
+</main>
+
+</body>
+
+</html>
